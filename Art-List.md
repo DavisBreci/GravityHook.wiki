@@ -9,17 +9,36 @@
 * Format: PNG RGBA
 * Comments N/A
 
-## Wall tile
+## Wall/Floor Tile Sprite (WallSprite)
+* Description: Static metal block sprite that corresponds to the generic, non-interactive tiles that compose the level's terrain.
+* Format: PNG RGBA
+* Comments: N/A
 
-## Grapple Node
+## Grapple Node Sprite (GrappleNode)
+* Description: Interactive metal block that Arrow Man can use his grappling hook on. It contains a blue ring that lights up when Arrow Man is within range.  
+* Format: PNG RGBA
+* Comments: N/A
 
-## Spike
+## Spike Sprite (Spike)
+* Description: Static sprite that looks like an upward-pointing spike.
+* Format: PNG RGBA
+* Comments: N/A
 
-## Trampoline
+## Trampoline Sprite (Trampoline)
+* Description: Static sprite that looks like a springboard.
+* Format: PNG RGBA
+* Comments: Should probably look similar to the trampolines/springs in Mario games.
 
 ## Goal
-
+* Description: 
+* Format: PNG RGBA
+* Comments: 
 ## Key
+
+## GravityHook Logo (Logo)
+* Descrption:
+* Format: PNG RGBA
+* Comments: N/A
 
 # Audio Assets
 
