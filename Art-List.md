@@ -30,10 +30,10 @@
 * Comments: Should probably look similar to the trampolines/springs in Mario games.
 
 ## Goal
-* Description: 
+* Description: Animated sprite of a portal.
 * Format: PNG RGBA
-* Comments: 
-## Key
+* Comments: Should change hue depending on whether or not you've gotten the key(s) for the level.
+
 
 ## GravityHook Logo (Logo)
 * Descrption:
