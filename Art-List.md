@@ -1,7 +1,7 @@
 # Visual Assets
 ## Arrow Man (Player)
 <img height="200" alt="ArrowGuy" src="https://github.com/user-attachments/assets/39e09259-a6b2-472e-8e56-a97f0667b586"/><br>
-* Description: Arrow Man is an anthropomorphic arrow (pointing in the current direction of gravity) that sports a backwards baseball cap and a pair of sunglasses. Arrow Man's sprites are animated and the animation frames are stored in a sprite sheet unless otherwise specified.
+* Description: Arrow Man is an anthropomorphic arrow (pointing in the current direction of gravity) that sports a backwards baseball cap and a pair of sunglasses. Arrow Man's sprites are animated and his animation frames are stored in a sprite sheet unless otherwise specified.
 * Animation sequences:
   * Idle: Arrow Man bounces in place.
   * Walking: Basic four-frame walk cycle with contact, down, passing, and up frames. Arrow Man's cap bounces off their head on the up frame and returns to its place in the following contact frame.
@@ -10,96 +10,116 @@
 * Comments N/A
 
 ## Wall/Floor Tile Sprite (WallSprite)
-* Description: Static metal block sprite that corresponds to the generic, non-interactive tiles that compose the level's terrain.
+* Description: This will be a static metal block sprite that corresponds to the generic, non-interactive tiles that compose the level's terrain.
 * Format: PNG RGBA
 * Comments: N/A
 
 ## Grapple Node Sprite (GrappleNode)
-* Description: Interactive metal block that Arrow Man can use his grappling hook on. It contains a blue ring that lights up when Arrow Man is within range. Animation frames are stored in a sprite sheet.
+* Description: This will be an interactive metal block that Arrow Man can use his grappling hook on. It contains a blue ring that lights up when Arrow Man is within range. Its animation frames will be stored in a sprite sheet.
 * Format: PNG RGBA
 * Comments: N/A
 
 ## Spike Sprite (Spike)
-* Description: Static sprite that looks like an upward-pointing spike.
+* Description: This will be a static sprite that looks like an upward-pointing spike.
 * Format: PNG RGBA
 * Comments: N/A
 
 ## Trampoline Sprite (Trampoline)
-* Description: Static sprite that looks like a springboard.
+* Description: This will be a static sprite that looks like a springboard.
 * Format: PNG RGBA
-* Comments: Should probably look similar to the trampolines/springs in Mario games.
+* Comments: It should probably look similar to the trampolines/springs in Mario games.
 
 ## Key
-* Description: Static sprite that looks like a key.
+* Description: This is a static sprite that looks like a key.
 * Format: PNG RGBA
 * Comments: N/A
 
 ## Goal
-* Description: Animated sprite of a portal. Animation frames are stored in a sprite sheet.
+* Description: This will be an animated sprite of a portal. Its animation frames will be stored in a sprite sheet.
 * Format: PNG RGBA
 * Comments: Should change hue depending on whether or not you've gotten the key(s) for the level.
 
 ## GravityHook Logo (Logo)
-* Descrption: Block text that reads "GravityHook." TO be used on menu against a solid background.
+* Descrption: This will be block text that reads "GravityHook." TO be used on menu against a solid background.
 * Format: PNG RGBA
 * Comments: N/A
 
 # Audio Assets
 
-## Title Music (Main theme)
-* Description:
-* Type: 
-* Format:
-* Comments: 
+## Title Music(Main theme)
+* Description: This will be the song that plays on the main menu, settings, and level select screens.
+* Type: Music
+* Format: WAV, 44.100 kHz, 16-bit, 1411 kbps
+* Comments: Should sound heroic and Follin-esque.
 
 ## Level Music (Level Theme)
-* Description:
-* Type: 
-* Format:
-* Comments: 
+* Description: This is the song that plays during levels.
+* Type: Music
+* Format: WAV, 44.100 kHz, 16-bit, 1411 kbps
+* Comments: It should be somewhat laid-back, not drowning out the sound effects.
 
 ## Goal Reached Jingle (Victory Theme)
-* Description:
-* Type: 
-* Format:
-* Comments: 
+* Description: This will be a brief fanfare that plays when the player completes a level.
+* Type: Music
+* Format: WAV, 44.100 kHz, 16-bit, 1411 kbps
+* Comments: It should incorporate motifs from the main theme.
 
 ## Grapple Node Activation SFX
-* Description:
-* Type: 
-* Format:
-* Comments: 
-
-## Grapple Node Deactivation SFX
-* Description:
-* Type: 
-* Format:
-* Comments: 
+* Description: This will be the sound that plays when Arrow Man enters the grappling radius of a grapple node.
+* Type: SFX
+* Format: WAV, 48.0 kHz, 24-bit, 192kbps
+* Comments: "VWOOM"
 
 ## Jump SFX
-* Description:
-* Type: 
-* Format:
-* Comments: 
+* Description: This will be the sound that plays when the player jumps off the ground.
+* Type: SFX
+* Format: WAV, 48.0 kHz, 24-bit, 192kbps
+* Comments: High-pitched "boing" sound.
 
 ## Walk SFX
-* Description:
-* Type: 
-* Format:
-* Comments: 
+* Description: These will be the sounds that plays when the Arrow Guy walks on a surface.
+* Type: SFX
+* Format:WAV, 48.0 kHz, 24-bit, 192kbps
+* Comments: N/A
 
 ## Landing SFX
+* Description: Plays when Arrow Guy makes contact with the group after reversing gravity by jumping.
+* Type: SFX
+* Format: WAV, 48.0 kHz, 24-bit, 192kbps
+* Comments: "THUD"
 
 ## Gravity Direction Change SFX
+* Description: This will be the sound that plays when the player changes gravity for any reason.
+* Type: SFX
+* Format: WAV, 48.0 kHz, 24-bit, 192kbps
+* Comments: "WOOSH"
 
 ## Trampoline Bounce SFX
+* Description: This will be the sound that plays when Arrow Guy bounces off a trampoline.
+* Type: SFX
+* Format: WAV, 48.0 kHz, 24-bit, 192kbps
+* Comments: It should be a lower-pitched "boing" sound than the jump SFX.
 
 ## GravityHook Engage
+* Description: This will be the sound that plays when the player grapples to a node.
+* Type:  SFX
+* Format: WAV, 48.0 kHz, 24-bit, 192kbps
+* Comments: 
 
 ## GravityHook Disengage
-
-
+* Description: This will be the sound that plays when the player releases their grappling hook.
+* Type: SFX
+* Format: WAV, 48.0 kHz, 24-bit, 192kbps
+* Comments: It should sound like firing a ray gun.
 
 ## Key Obtained SFX
+* Description: This will be the sound that plays when the player obtains a key.
+* Type: SFX
+* Format: WAV, 48.0 kHz, 24-bit, 192kbps
+* Comments: 
 
 ## Death SFX
+* Description: This will be the sound that plays when the player falls on spikes.
+* Type: SFX
+* Format: WAV, 48.0 kHz, 24-bit, 192kbps
+* Comments: 
