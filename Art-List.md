@@ -15,7 +15,7 @@
 * Comments: N/A
 
 ## Grapple Node Sprite (GrappleNode)
-* Description: Interactive metal block that Arrow Man can use his grappling hook on. It contains a blue ring that lights up when Arrow Man is within range.  
+* Description: Interactive metal block that Arrow Man can use his grappling hook on. It contains a blue ring that lights up when Arrow Man is within range. Animation frames are stored in a sprite sheet.
 * Format: PNG RGBA
 * Comments: N/A
 
@@ -29,16 +29,77 @@
 * Format: PNG RGBA
 * Comments: Should probably look similar to the trampolines/springs in Mario games.
 
+## Key
+* Description: Static sprite that looks like a key.
+* Format: PNG RGBA
+* Comments: N/A
+
 ## Goal
-* Description: Animated sprite of a portal.
+* Description: Animated sprite of a portal. Animation frames are stored in a sprite sheet.
 * Format: PNG RGBA
 * Comments: Should change hue depending on whether or not you've gotten the key(s) for the level.
 
-
 ## GravityHook Logo (Logo)
-* Descrption:
+* Descrption: Block text that reads "GravityHook." TO be used on menu against a solid background.
 * Format: PNG RGBA
 * Comments: N/A
 
 # Audio Assets
 
+## Title Music (Main theme)
+* Description:
+* Type: 
+* Format:
+* Comments: 
+
+## Level Music (Level Theme)
+* Description:
+* Type: 
+* Format:
+* Comments: 
+
+## Goal Reached Jingle (Victory Theme)
+* Description:
+* Type: 
+* Format:
+* Comments: 
+
+## Grapple Node Activation SFX
+* Description:
+* Type: 
+* Format:
+* Comments: 
+
+## Grapple Node Deactivation SFX
+* Description:
+* Type: 
+* Format:
+* Comments: 
+
+## Jump SFX
+* Description:
+* Type: 
+* Format:
+* Comments: 
+
+## Walk SFX
+* Description:
+* Type: 
+* Format:
+* Comments: 
+
+## Landing SFX
+
+## Gravity Direction Change SFX
+
+## Trampoline Bounce SFX
+
+## GravityHook Engage
+
+## GravityHook Disengage
+
+
+
+## Key Obtained SFX
+
+## Death SFX
