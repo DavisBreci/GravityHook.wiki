@@ -1,7 +1,7 @@
 # Visual Assets
 ## Arrow Man (Player)
 <img height="200" alt="ArrowGuy" src="https://github.com/user-attachments/assets/39e09259-a6b2-472e-8e56-a97f0667b586"/><br>
-* Description: Arrow Man is an anthropomorphic arrow (pointing in the current direction of gravity) that sports a backwards baseball cap and a pair of sunglasses. Arrow Man's sprites are animated and his animation frames are stored in a sprite sheet unless otherwise specified.
+* Description: Arrow Man is an anthropomorphic arrow (pointing in the current direction of gravity) that sports a backwards baseball cap. Arrow Man's sprites are animated and his animation frames are stored in a sprite sheet unless otherwise specified.
 * Animation sequences:
   * Idle: Arrow Man bounces in place.
   * Walking: Basic four-frame walk cycle with contact, down, passing, and up frames. Arrow Man's cap bounces off their head on the up frame and returns to its place in the following contact frame.
@@ -104,22 +104,22 @@
 * Description: This will be the sound that plays when the player grapples to a node.
 * Type:  SFX
 * Format: WAV, 48.0 kHz, 24-bit, 192kbps
-* Comments: 
+* Comments: It should sound like activating a lightsaber.
 
 ## GravityHook Disengage
 * Description: This will be the sound that plays when the player releases their grappling hook.
 * Type: SFX
 * Format: WAV, 48.0 kHz, 24-bit, 192kbps
-* Comments: It should sound like firing a ray gun.
+* Comments: It should sound like deactivating a lightsaber.
 
 ## Key Obtained SFX
 * Description: This will be the sound that plays when the player obtains a key.
 * Type: SFX
 * Format: WAV, 48.0 kHz, 24-bit, 192kbps
-* Comments: 
+* Comments: It might sound like collecting a coin in Mario.
 
 ## Death SFX
 * Description: This will be the sound that plays when the player falls on spikes.
 * Type: SFX
 * Format: WAV, 48.0 kHz, 24-bit, 192kbps
-* Comments: 
+* Comments: It shouldn't be overbearing because players might die frequently.
