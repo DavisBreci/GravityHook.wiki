@@ -1,5 +1,14 @@
-Gravity Hook does not follow the gameplay conventions of standard platforming. Most notably, the player does not jump in the normal sense of the word.
-This is how the player may move and interact with the environment:
+## Buttons - Default Mappings (Playstation controller)
+UP - DPAD UP
+DOWN - DPAD DOWN
+LEFT - DPAD LEFT
+RIGHT - DPAD RIGHT
+JUMP - CROSS
+DASH - SQUARE
+HOOK - R1
+RESET - L1
+
+## Movement/Physics Interactions
 * At all times, there exists a gravity direction arrow that can point toward any cardinal direction
 * The player will always "fall" (accelerate) along the gravity direction
 * The player may only move perpendicular to the gravity direction
@@ -13,3 +22,17 @@ This is how the player may move and interact with the environment:
 * Becoming grounded will release the hook
 * If the player's hurtbox contacts a spike, the player will die and restart the level
 * If the player contacts the goal, movement is halted and the victory screen will show
+* If the player presses the "RESET" button during a level, the level, player, and timer are reset.
+
+## Timer
+* When a level starts, a timer begins counting upward
+* The player's best time is recorded for each level
+* The timer is reset to 0.00 when a level is restarted
+* When the player contacts the goal, the timer is stopped and the level's time record is updated
+
+## Menus
+* Player input begins being polled when the title screen is loaded
+* The player may navigate menus with the mouse or the movement keys (arrow keys or wasd)
+* The player may select items from menus with left click or the "JUMP" button
+* Pressing the "PAUSE" button while in a level will halt character movement, pause the timer, and show the pause menu
+* In the level select menu, the best time for each completed level is displayed
