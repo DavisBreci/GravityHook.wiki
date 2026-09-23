@@ -6,7 +6,8 @@
 * JUMP - CROSS
 * DASH - SQUARE
 * HOOK - R1
-* RESET - L1
+* PAUSE - START
+* RESET - SELECT
 
 ## Movement/Physics Interactions
 * At all times, there exists a gravity direction arrow that can point toward any cardinal direction
