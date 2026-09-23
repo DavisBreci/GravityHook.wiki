@@ -1,12 +1,12 @@
 ## Buttons - Default Mappings (Playstation controller)
-UP - DPAD UP
-DOWN - DPAD DOWN
-LEFT - DPAD LEFT
-RIGHT - DPAD RIGHT
-JUMP - CROSS
-DASH - SQUARE
-HOOK - R1
-RESET - L1
+* UP - DPAD UP
+* DOWN - DPAD DOWN
+* LEFT - DPAD LEFT
+* RIGHT - DPAD RIGHT
+* JUMP - CROSS
+* DASH - SQUARE
+* HOOK - R1
+* RESET - L1
 
 ## Movement/Physics Interactions
 * At all times, there exists a gravity direction arrow that can point toward any cardinal direction
