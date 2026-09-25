@@ -42,7 +42,7 @@
 ## GravityHook Logo (Logo)
 * Descrption: This will be block text that reads "GravityHook." TO be used on menu against a solid background.
 * Format: PNG RGBA
-* Comments: N/A
+* Comments: Most menu graphics will consist of solid rectangles, which will be done in-engine rather than through art assets.
 
 # Audio Assets
 
