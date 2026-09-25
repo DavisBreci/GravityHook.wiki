@@ -8,9 +8,8 @@
 <img width="1620" alt="Page 5" src="https://github.com/user-attachments/assets/18c66dee-cabf-49d0-93a6-1245aca92ad6" /> <br>
 # Pause Popup Scene (Pause.tscn)
 <img width="1620"  alt="Page 6" src="https://github.com/user-attachments/assets/63491609-d5c6-4da1-88fd-12913aabf62a" /> <br>
-
 # Level Scene (Level.tscn)
-<img height="4720" alt="Page 1" src="https://github.com/user-attachments/assets/3dfc1eac-4a0c-47c7-8ef7-658984ba5a62" /> <br>
+<img width="1620" alt="Page 1" src="https://github.com/user-attachments/assets/3dfc1eac-4a0c-47c7-8ef7-658984ba5a62" /> <br>
 
 ## Node List
 Note: "Relevant Components" essentially means all of the inherited components that are referenced in the code. Thus, a stationary object's transform data that is never referenced by the player would not be considered relevant.
