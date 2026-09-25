@@ -23,11 +23,17 @@ Relevant Components: n/a<br>
 Sub-Nodes: CollisionShape2D, Sprite2D<br>
 Dev Notes: Simple triangular hitbox with a sprite. Sends signal to Player on hit<br>
 
+### Goal
+Type: Sprite2D<br>
+Relevant Components: n/a<br>
+Sub-Nodes: CollisionShape2D<br>
+Dev Notes: Signals to level when the player enters the CollisionShape<br>
+
 ### Level
 Type: Node2D<br>
 Relevant Components: n/a<br>
 Sub-Nodes: TileMapLayer, Player, Sprite2D<br>
-Dev Notes: Sprite2D is an arrow texture that points toward the gravity direction when receiving a signal from Player. TileMapLayer contains the tile data for a level, which includes all floors/walls/ceilings, GrappleNodes, and Spikes<br>
+Dev Notes: Sprite2D is an arrow texture that points toward the gravity direction when receiving a signal from Player. TileMapLayer contains the tile data for a level, which includes all floors/walls/ceilings, GrappleNodes, Spikes, and a Goal<br>
 
 ### Menu
 Type: VBoxContainer<br>
