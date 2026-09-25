@@ -15,6 +15,7 @@
 * Comments: N/A
 
 ## Grapple Node Sprite (GrappleNode)
+<img width="100" height="100" alt="Tiles" src="https://github.com/user-attachments/assets/23074c4b-86ef-4c1a-8ce5-8c144119adbc" /> <br>
 * Description: This will be an interactive metal block that Arrow Man can use his grappling hook on. It contains a blue ring that lights up when Arrow Man is within range. Its animation frames will be stored in a sprite sheet.
 * Format: PNG RGBA
 * Comments: N/A
@@ -30,6 +31,7 @@
 * Comments: It should probably look similar to the trampolines/springs in Mario games.
 
 ## Key
+<img width="421" height="384" alt="Illustration 20260925" src="https://github.com/user-attachments/assets/e4661271-e180-46df-83a2-a45c35414456" /> <br>
 * Description: This is a static sprite that looks like a key.
 * Format: PNG RGBA
 * Comments: N/A
