@@ -15,7 +15,7 @@
 * Comments: N/A
 
 ## Grapple Node Sprite (GrappleNode)
-<img width="100" height="100" alt="Tiles" src="https://github.com/user-attachments/assets/23074c4b-86ef-4c1a-8ce5-8c144119adbc" /> <br>
+<img width="100" height="100" alt="Tiles" style="image-rendering: pixelated;" src="https://github.com/user-attachments/assets/23074c4b-86ef-4c1a-8ce5-8c144119adbc" /> <br>
 * Description: This will be an interactive metal block that Arrow Man can use his grappling hook on. It contains a blue ring that lights up when Arrow Man is within range. Its animation frames will be stored in a sprite sheet.
 * Format: PNG RGBA
 * Comments: N/A
