@@ -70,59 +70,59 @@
 ## Grapple Node Activation SFX
 * Description: This will be the sound that plays when Arrow Man enters the grappling radius of a grapple node.
 * Type: SFX
-* Format: WAV, 48.0 kHz, 24-bit, 192kbps
+* Format: WAV PCM, 48 kHz, 24-bit, mono, 1152 kbps
 * Comments: "VWOOM"
 
 ## Jump SFX
 * Description: This will be the sound that plays when the player jumps off the ground.
 * Type: SFX
-* Format: WAV, 48.0 kHz, 24-bit, 192kbps
+* Format: WAV PCM, 48 kHz, 24-bit, mono, 1152 kbps
 * Comments: High-pitched "boing" sound.
 
 ## Walk SFX
 * Description: These will be the sounds that play when the Arrow Guy walks on a surface.
 * Type: SFX
-* Format:WAV, 48.0 kHz, 24-bit, 192kbps
+* Format: WAV PCM, 48 kHz, 24-bit, mono, 1152 kbps
 * Comments: N/A
 
 ## Landing SFX
 * Description: Plays when Arrow Guy makes contact with the ground after reversing gravity by jumping.
 * Type: SFX
-* Format: WAV, 48.0 kHz, 24-bit, 192kbps
+* Format: WAV PCM, 48 kHz, 24-bit, mono, 1152 kbps
 * Comments: "THUD"
 
 ## Gravity Direction Change SFX
 * Description: This will be the sound that plays when the player changes gravity for any reason.
 * Type: SFX
-* Format: WAV, 48.0 kHz, 24-bit, 192kbps
+* Format: WAV PCM, 48 kHz, 24-bit, mono, 1152 kbps
 * Comments: "WOOSH"
 
 ## Trampoline Bounce SFX
 * Description: This will be the sound that plays when Arrow Guy bounces off a trampoline.
 * Type: SFX
-* Format: WAV, 48.0 kHz, 24-bit, 192kbps
+* Format: WAV PCM, 48 kHz, 24-bit, mono, 1152 kbps
 * Comments: It should be a lower-pitched "boing" sound than the jump SFX.
 
 ## GravityHook Engage
 * Description: This will be the sound that plays when the player grapples to a node.
 * Type:  SFX
-* Format: WAV, 48.0 kHz, 24-bit, 192kbps
+* Format: WAV PCM, 48 kHz, 24-bit, mono, 1152 kbps
 * Comments: It should sound like activating a lightsaber.
 
 ## GravityHook Disengage
 * Description: This will be the sound that plays when the player releases their grappling hook.
 * Type: SFX
-* Format: WAV, 48.0 kHz, 24-bit, 192kbps
+* Format: WAV PCM, 48 kHz, 24-bit, mono, 1152 kbps
 * Comments: It should sound like deactivating a lightsaber.
 
 ## Key Obtained SFX
 * Description: This will be the sound that plays when the player obtains a key.
 * Type: SFX
-* Format: WAV, 48.0 kHz, 24-bit, 192kbps
+* Format: WAV PCM, 48 kHz, 24-bit, mono, 1152 kbps
 * Comments: It might sound like collecting a coin in Mario.
 
 ## Death SFX
 * Description: This will be the sound that plays when the player falls on spikes.
 * Type: SFX
-* Format: WAV, 48.0 kHz, 24-bit, 192kbps
+* Format: WAV PCM, 48 kHz, 24-bit, mono, 1152 kbps
 * Comments: It shouldn't be overbearing because players might die frequently.
