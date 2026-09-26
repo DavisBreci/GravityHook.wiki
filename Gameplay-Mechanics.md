@@ -10,6 +10,7 @@
 * RESET - SELECT
 
 ## Movement/Physics Interactions
+<img width="2880" alt="image" src="https://github.com/user-attachments/assets/04590f9b-6890-48ff-8ee4-f5badb5c7100" /> <br>
 * At all times, there exists a gravity direction arrow that can point toward any cardinal direction
 * The player will always "fall" (accelerate) along the gravity direction
 * The player may only move perpendicular to the gravity direction
