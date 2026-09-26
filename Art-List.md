@@ -80,7 +80,7 @@
 * Comments: High-pitched "boing" sound.
 
 ## Walk SFX
-* Description: These will be the sounds that plays when the Arrow Guy walks on a surface.
+* Description: These will be the sounds that play when the Arrow Guy walks on a surface.
 * Type: SFX
 * Format:WAV, 48.0 kHz, 24-bit, 192kbps
 * Comments: N/A
