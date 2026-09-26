@@ -66,3 +66,6 @@ This is a script that controls the pause popup. It is not provided by the engine
 
 ## level_complete.gd
 This is a script that controls the level-complete popup. It is not provided by the engine.
+
+## VBoxContainer
+This is a node that vertically arranges UI elements.
