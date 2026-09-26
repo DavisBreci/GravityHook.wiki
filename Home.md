@@ -8,9 +8,10 @@ Gravity Hook is a puzzle-platformer featuring Arrow Man, an anthropomorphic arro
 # Similar Games
 ## **_VVVVV_** 
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/1ea46048-3e77-424a-8792-97655a6940b7" /> <br>
-<div style="text-align: center;">[Image from [AmmiOVods on Youtube](https://www.youtube.com/@AmmiOVods)]</div><br>
+[Image from ["AmmiOVods" on Youtube](https://www.youtube.com/@AmmiOVods)]<br>
 **_VVVVV_**  is another puzzle platformer. It's most similar to our game in that the player reverses gravity rather than jumping and is forced to navigate spike-filled levels. Unlike our game, levels often take up multiple screens, and the direction of gravity is always vertical.
 ## **_Grapple Dog_**
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/bb604c47-2f17-4c76-8b3e-c504b537be0e" /> <br>
+[Image from ["You Can Play This Too!" on Youtube](https://www.youtube.com/@youcanplaythistoo9722)] <br>
 **_Grapple Dog_** is an action platformer where the protagonist wields a grappling hook, much like our Arrow Man. Unlike our game, it's focused on traditional side-scrolling gameplay and features combat.
 
