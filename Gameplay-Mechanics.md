@@ -38,3 +38,15 @@
 * The player may select items from menus with left click or the "JUMP" button
 * Pressing the "PAUSE" button while in a level will halt character movement, pause the timer, and show the pause menu
 * In the level select menu, the best time for each completed level is displayed
+## Menu Concept Images
+### Title
+<img width="444" alt="image" src="https://github.com/user-attachments/assets/06b5245e-1918-4e32-bd8f-ddc2b872065b"/> <br>
+### Settings
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/cd32b74f-5bb8-40d8-a6de-461f80e541ff" /> <br>
+### Level Complete
+<img width="900"  alt="image" src="https://github.com/user-attachments/assets/fe659f30-6204-42e4-aa54-71d85652cb22" /> <br>
+### Level Select
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/7c4fbcde-a511-49ea-8360-79733897b913" /> <br>
+### Pause
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/096c8a7a-f52e-4b1b-a125-31e3a39c7f21" /> <br>
+
