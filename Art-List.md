@@ -86,7 +86,7 @@
 * Comments: N/A
 
 ## Landing SFX
-* Description: Plays when Arrow Guy makes contact with the group after reversing gravity by jumping.
+* Description: Plays when Arrow Guy makes contact with the ground after reversing gravity by jumping.
 * Type: SFX
 * Format: WAV, 48.0 kHz, 24-bit, 192kbps
 * Comments: "THUD"
