@@ -6,7 +6,7 @@ By PreFAB Games (Davis Breci, Rivers Amyette, Christopher Ferguson)
 Gravity Hook is a puzzle-platformer featuring Arrow Man, an anthropomorphic arrow with strange powers that allow him to manipulate gravity. Arrow Man can walk onto walls and flip the direction of gravity by jumping from any surface. To boot, he wields the titular Gravity Hook, a grappling hook that allows him to swing between specially marked grappling nodes. The player is tasked with cleverly using Arrow Man's powers to collect keys, avoid spikes, and ultimately reach the goal of each level. The Game will be similar to **_VVVVV_** (Terry Cavanagh 2010) and Grapple Dog (Super Rare Games 2022).
 # Similar Games
 ## VVVVV
-<img width="1440" height="1080" alt="image" src="https://github.com/user-attachments/assets/484c0cb9-b1f9-4c30-8661-a9576731b9a6" />
+<img height="1080" alt="image" src="https://github.com/user-attachments/assets/484c0cb9-b1f9-4c30-8661-a9576731b9a6" />
 ## Grapple Dog
-<img width="720" height="720" alt="image" src="https://github.com/user-attachments/assets/22e1475c-3250-4529-880e-69491323f1e1" />
+<img height="720" alt="image" src="https://github.com/user-attachments/assets/22e1475c-3250-4529-880e-69491323f1e1" />
 
