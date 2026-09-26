@@ -38,14 +38,14 @@ Sub-Nodes: An arbitrary number of Button nodes<br>
 Dev Notes: It's just a menu<br>
 
 ## Trampoline 
-Type: StaticBody2D
-Relevant Components: Transform
-Sub-Nodes:  Area2D, CollisionShape2D, Sprite2D
-Dev Notes: Applies force to player upon contact
+Type: StaticBody2D <br>
+Relevant Components: Transform <br>
+Sub-Nodes:  Area2D, CollisionShape2D, Sprite2D <br>
+Dev Notes: Applies force to player upon contact <br>
 
 ## Key
-Type: StaticBody2D
-Relevant Components: Transform
-Sub-Nodes: Area2D, Sprite2D
-Dev Notes: Collected by player to unlock goal
+Type: StaticBody2D <br>
+Relevant Components: Transform <br>
+Sub-Nodes: Area2D, Sprite2D <br>
+Dev Notes: Collected by player to unlock goal <br>
 
