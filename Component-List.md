@@ -38,7 +38,7 @@ This is a horizontal slider used to select a value within a range. It is provide
 This is a script that controls Arrow Man’s input, movement, gravity direction, dashing, grappling, collisions, and animation state. It is not provided by the engine.
 
 ## level.gd
-This is a script that controls level-wide behavior, including loading the selected level, restarting after death, tracking keys, and showing the pause or completion popups.
+This is a script that controls level-wide behavior, including loading the selected level, restarting after death, tracking keys, and showing the pause or completion popups. It is not provided by the engine.
 
 ## grapple_node.gd
 This is a script that controls a Grapple Node’s visual state and notifies the player when they enter or leave the node’s hook radius. It is not provided by the engine.
