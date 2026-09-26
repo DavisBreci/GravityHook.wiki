@@ -1,99 +1,68 @@
-## Node2D
-**Engine-provided:** Yes  
-A basic 2D node used as a parent for objects that need a position and rotation in the level, such as the level itself.
+## Node2D 
+This is the basic 2D node that's used as a parent for objects that need a position and rotation. It is provided by the engine.
 
-## ColorRect
-**Engine-provided:** Yes  
-A rectangular UI element filled with a solid color. It is used for simple menu backgrounds, panels, and overlays.
+## ColorRect 
+This is a solid color UI element. It is used for simple backgrounds and is provided by the engine.
 
 ## Button
-**Engine-provided:** Yes  
-A standard clickable UI button. It can also be selected with keyboard or controller input and sends a signal when pressed.
+This is a clickable button to be placed in menus. It is provided by the engine.
 
 ## CharacterBody2D
-**Engine-provided:** Yes  
-A 2D physics body designed for player-controlled movement. Arrow Man uses it for movement, collision checks, and gravity-based motion.
+This is a 2D physics body that represents a platformer character. It is provided by the engine.
 
-## Area2D
-**Engine-provided:** Yes  
-A 2D detection area that can report when another object enters or exits it. It is used for interactions such as grapple ranges, goals, and collectibles.
+## Area2D  
+This is a 2D detection area that can signal when another object enters or exits it. It is provided by the engine.
 
-## CollisionShape2D
-**Engine-provided:** Yes  
-Defines the collision shape used by a physics body or detection area. Different shapes are used for the player, hazards, grapple ranges, and level objects.
+## CollisionShape2D 
+This is a node that used to define the collision shape used by a physics body or detection area. It is provided by the engine. 
 
-## Sprite2D
-**Engine-provided:** Yes  
-Displays a static 2D image in the game world. It is used for objects such as tiles, spikes, keys, and grapple-node graphics.
+## Sprite2D  
+This displays a static 2D image on the screen. It is provided by the engine.
 
 ## AnimatedSprite2D
-**Engine-provided:** Yes  
-Displays a sequence of sprite frames as an animation. It is used for Arrow Man’s idle, movement, and gravity-transition animations.
+This displays a sequence of sprite frames as an animation. It is provided by the engine.
 
 ## TileMapLayer
-**Engine-provided:** Yes  
-Stores and draws the tiles that make up a level. It is used for the level’s walls, floors, ceilings, and other terrain.
-
-## StaticBody2D
-**Engine-provided:** Yes  
-A physics body that remains in place while other bodies can collide with it. It is used for stationary objects such as spikes, grapple nodes, and trampolines.
+This stores and draws the tiles that make up a level. It is provided by the engine.
+ 
+## StaticBody2D 
+This is a physics body that remains in place while other bodies can collide with it. It is provided by the engine.
 
 ## Label
-**Engine-provided:** Yes  
-Displays text on the screen. Labels are used for menu text, level names, instructions, and other interface information.
+This is a GUI element that displays text on the screen. It is provided by the engine.
 
-## TextureButton
-**Engine-provided:** Yes  
-A button that uses images for its normal, hovered, and pressed appearances. It is used for menu buttons that need a custom visual style.
-
-## VBoxContainer
-**Engine-provided:** Yes  
-A UI container that automatically arranges its child controls in a vertical column. It can be used to keep menu buttons evenly spaced.
-
-## HSlider
-**Engine-provided:** Yes  
-A horizontal slider used to select a value within a range. It is used in the settings menu for audio-volume controls.
+## HSlider  
+This is a horizontal slider used to select a value within a range. It is provided by the engine.
 
 ## player.gd
-**Engine-provided:** No  
-Controls Arrow Man’s input, movement, gravity direction, dashing, grappling, collisions, and animation state.
+This is a script that controls Arrow Man’s input, movement, gravity direction, dashing, grappling, collisions, and animation state. It is not provided by the engine.
 
 ## level.gd
-**Engine-provided:** No  
-Controls level-wide behavior, including loading the selected level, restarting after death, tracking keys, and showing the pause or completion popups.
+This is a script that controls level-wide behavior, including loading the selected level, restarting after death, tracking keys, and showing the pause or completion popups.
 
 ## grapple_node.gd
-**Engine-provided:** No  
-Controls a Grapple Node’s active range and visual state. It notifies the player when they enter or leave the node’s hook radius.
+This is a script that controls a Grapple Node’s visual state and notifies the player when they enter or leave the node’s hook radius. It is not provided by the engine.
 
 ## spike.gd
-**Engine-provided:** No  
-Handles spike interactions and reports when the player touches a spike.
+This is a script that handles spike collisions and signals when the player touches a spike. It is not provided by the engine.
 
 ## goal.gd
-**Engine-provided:** No  
-Handles the level goal and signals the level when the player reaches it after meeting the level’s requirements.
+This is a script that handles the level goal and signals the level when the player reaches it after obtaining any keys needed for level completion. It is not provided by the engine.
 
 ## trampoline.gd
-**Engine-provided:** No  
-Applies a force to the player when they land on a trampoline, allowing them to launch in the appropriate direction.
+This is a script that applies a force to the player when they land on a trampoline. It is not provided by the engine.
 
 ## title.gd
-**Engine-provided:** No  
-Handles input on the title screen and sends the player to level select, settings, or exits the game.
+This is a script that handles input on the title screen and sends the player to level select, settings, or exits the game. It is not provided by the engine.
 
 ## settings.gd
-**Engine-provided:** No  
-Handles settings-menu input, including volume-slider changes and returning to the title screen.
+This is a script that handles changes to the game's settings in the settings menu like volume-slider changes. It is not provided by the engine.
 
-## level_select.gd
-**Engine-provided:** No  
-Handles level-button input and loads the level selected by the player.
+## level_select.gd 
+This is a script that handles the level select screen. It is not provided by the engine.
 
 ## pause.gd
-**Engine-provided:** No  
-Controls the pause popup. It allows the player to resume the current level or return to level select.
+This is a script that controls the pause popup. It is not provided by the engine.
 
 ## level_complete.gd
-**Engine-provided:** No  
-Controls the level-complete popup. It lets the player continue to the next level, retry the current level, or return to level select.
+This is a script that controls the level-complete popup. It is not provided by the engine.
