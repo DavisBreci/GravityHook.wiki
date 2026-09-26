@@ -40,7 +40,7 @@
 * In the level select menu, the best time for each completed level is displayed
 ## Menu Concept Images
 ### Title
-<img width="444" alt="image" src="https://github.com/user-attachments/assets/06b5245e-1918-4e32-bd8f-ddc2b872065b"/> <br>
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/06b5245e-1918-4e32-bd8f-ddc2b872065b"/> <br>
 ### Settings
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/cd32b74f-5bb8-40d8-a6de-461f80e541ff" /> <br>
 ### Level Complete
